@@ -47,7 +47,7 @@ I also collaborate with researchers at:
 
 I also serve as a reviewer for JMLR, ICML, NeurIPS, ICLR, CVPR, ECCV, AAAI, UAI, ACM MM, IEEE T-MM, IEEE T-ETCI, IoTJ, ESWA, EAAI...
 
-Feel free to reach me at <a href="mailto:weichen.work&#64;gmail.com">weichen.work&#64;gmail.com</a> or <a href="mailto:weichen001.work&#64;foxmail.com">weichen001.work&#64;foxmail.com</a>.
+Feel free to reach me at <a href="mailto:weichen.agent&#64;gmail.com">weichen.agent&#64;gmail.com</a> or <a href="mailto:weichen001.work&#64;foxmail.com">weichen001.work&#64;foxmail.com</a>.
 
 
 <span class='anchor' id='news'></span>
